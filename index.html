@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#ff1493">
+<title>Amyrah ❤️ Happy Birthday - My Love</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<style>
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e, #1a1a40);
+    background-size: 400% 400%;
+    animation: bgMove 15s ease infinite;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+    position: relative;
+}
+
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+#starsCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 1;
+}
+
+.luxury-card {
+    max-width: 95vw;
+    width: 420px;
+    padding: 40px 30px;
+    background: rgba(255, 255, 255, 0.18);
+    border-radius: 30px;
+    backdrop-filter: blur(30px);
+    -webkit-backdrop-filter: blur(30px);
+    border: 1px solid rgba(255, 182, 193, 0.4);
+    box-shadow: 
+        0 25px 50px rgba(0, 0, 0, 0.6),
+        0 0 0 1px rgba(255, 20, 147, 0.1);
+    animation: float 6s ease-in-out infinite;
+    z-index: 10;
+    position: relative;
+    margin: 20px auto;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) rotateX(0deg); }
+    50% { transform: translateY(-12px) rotateX(2deg); }
+}
+
+h1 {
+    font-family: "Dancing Script", cursive;
+    font-size: clamp(2.8rem, 9vw, 5rem);
+    background: linear-gradient(135deg, #ff1493, #ffb6c1, #ff69b4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 12px;
+    text-shadow: 0 0 40px rgba(255, 20, 147, 0.8);
+    animation: heartbeat 2s ease-in-out infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.04); }
+}
+
+.subtitle {
+    font-size: clamp(1.2rem, 3.5vw, 1.7rem);
+    background: linear-gradient(45deg, #ffb6c1, #ffd700);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.love-glow {
+    font-size: clamp(1.4rem, 4vw, 2rem);
+    color: #ffd700;
+    font-weight: 700;
+    margin: 20px 0;
+    padding: 20px 30px;
+    background: linear-gradient(135deg, rgba(255, 215, 0, 0.15), rgba(255, 182, 193, 0.1));
+    border-radius: 25px;
+    border: 2px solid rgba(255, 215, 0, 0.4);
+    animation: loveGlow 3s ease-in-out infinite;
+    box-shadow: 0 0 40px rgba(255, 215, 0, 0.5);
+}
+
+@keyframes loveGlow {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.06); }
+}
+
+.love-box {
+    font-size: clamp(1.1rem, 2.8vw, 1.2rem);
+    line-height: 1.7;
+    background: rgba(255, 182, 193, 0.18);
+    padding: 25px;
+    border-radius: 25px;
+    margin: 20px 0;
+    border: 2px solid rgba(255, 20, 147, 0.3);
+    max-height: 35vh;
+    overflow-y: auto;
+}
+
+.hinglish {
+    color: #ff69b4;
+    font-weight: 600;
+    margin: 12px 0;
+}
+
+.countdown {
+    font-size: clamp(1.8rem, 5vw, 3rem);
+    font-weight: 800;
+    color: #ffd700;
+    margin: 25px 0;
+    animation: countdownPulse 1s ease-in-out infinite;
+    display: none;
+}
+
+@keyframes countdownPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+button {
+    padding: 18px 35px;
+    border: none;
+    border-radius: 35px;
+    background: linear-gradient(135deg, #ff1493, #ff69b4);
+    color: white;
+    font-size: clamp(1.1rem, 3vw, 1.2rem);
+    font-weight: 600;
+    cursor: pointer;
+    margin: 12px;
+    transition: all 0.4s ease;
+    box-shadow: 0 12px 30px rgba(255, 20, 147, 0.5);
+    min-height: 55px;
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(255, 20, 147, 0.7);
+}
+
+#typing {
+    font-size: clamp(1.3rem, 4vw, 1.8rem);
+    min-height: 3rem;
+    margin: 25px 0;
+    font-weight: 400;
+    color: #ffb6c1;
+}
+
+.layer { display: none; }
+.layer.active { 
+    display: block; 
+    animation: fadeInUp 1s ease;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.heart {
+    position: fixed;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    color: #ff1493;
+    pointer-events: none;
+    z-index: 5;
+    animation: heartFloat 7s linear infinite;
+}
+
+@keyframes heartFloat {
+    0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(-40vh) rotate(720deg); opacity: 0; }
+}
+
+.controls {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 15px;
+    z-index: 100;
+}
+
+.music-toggle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background: linear-gradient(135deg, #ff1493, #ff69b4);
+    color: white;
+    font-size: 1.4rem;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(255, 20, 147, 0.5);
+    transition: all 0.4s ease;
+}
+
+.music-toggle:hover, .music-toggle:active {
+    transform: scale(1.15);
+}
+
+@media (min-width: 768px) {
+    .controls { display: none; }
+}
+</style>
+</head>
+
+<body>
+<canvas id="starsCanvas"></canvas>
+
+<div class="luxury-card">
+    <!-- Layer 1: Intro -->
+    <div id="intro" class="layer active">
+        <h1>Amyrah</h1>
+        <div class="subtitle">My Forever Love 💕</div>
+        <div id="typing"></div>
+        <div class="love-glow">Happy Birthday Jaan! 🎂✨</div>
+        <div class="countdown" id="countdown"></div>
+    </div>
+
+    <!-- Layer 2: Birthday -->
+    <div id="birthday" class="layer">
+        <h1>Happy Birthday 🎂</h1>
+        <div class="subtitle">My Beautiful Amyrah</div>
+        <div class="love-box">
+            <div style="font-size: 1.3em; margin-bottom: 15px; color: #ffd700;">🎈 Special Day Meri Jaan 🎈</div>
+            <div class="hinglish">Tum meri life ki sabse khoobsurat feeling ho 💖</div>
+            <div>Tumhari smile meri duniya roshan karti hai ☀️</div>
+            <div class="hinglish">Tumhare bina sab kuch adhoora sa lagta hai ❤️</div>
+            <div style="font-size: 1.4em; color: #ff1493; font-weight: 700; margin-top: 15px;">
+                Tu Meri Jaan Hai! 😍
+            </div>
+        </div>
+        <button onclick="showMyLove()">💖 Dil Se Dil Tak</button>
+    </div>
+
+    <!-- Layer 3: Love -->
+    <div id="love" class="layer">
+        <h1>I Love You Forever 💍</h1>
+        <div class="subtitle">Amyrah - Meri Zindagi</div>
+        <div class="love-glow">Hamesha Saath! 💕</div>
+        <div class="love-box">
+            <div><strong>💝 Tu Hai:</strong></div>
+            <div>• Mera Pehla Pyaar</div>
+            <div>• Meri Khushi 💓</div>
+            <div>• Meri jeene Wajah</div>
+            <div class="hinglish">Tum bin life adhuri si hai ✨</div>
+            <div style="font-size: 1.3em; margin-top: 20px; color: #ffd700; font-weight: 700;">
+                Happy Birthday Meri Jaan! 🎉💖
+            </div>
+        </div>
+        <button onclick="celebrateLove()">🎊 Hum Saath Celebrate!</button>
+    </div>
+</div>
+
+<div class="controls">
+    <button class="music-toggle" id="musicToggle" onclick="toggleMusic()">🎵</button>
+</div>
+
+<script>
+// Stars Animation - ✅ FIXED
+const canvas = document.getElementById("starsCanvas");
+const ctx = canvas.getContext("2d");
+
+function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+}
+resizeCanvas();
+window.addEventListener("resize", resizeCanvas);
+
+let stars = [];
+for(let i = 0; i < 150; i++) {
+    stars.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 2 + 0.5,
+        s: Math.random() * 0.6 + 0.1
+    });
+}
+
+function animateStars() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    stars.forEach(star => {
+        ctx.beginPath();
+        ctx.arc(star.x, star.y, star.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255, 215, 0, ${star.r * 0.5})`; // ✅ FIXED
+        ctx.fill();
+        
+        star.y += star.s;
+        if(star.y > canvas.height) star.y = 0;
+        star.x += Math.sin(Date.now() * 0.0008 + star.y) * 0.3;
+    });
+    requestAnimationFrame(animateStars);
+}
+
+// Hearts Rain
+const hearts = ['💖', '💕', '💗', '❤️', '💝'];
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = hearts[Math.floor(Math.random() * 5)];
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (Math.random() * 3 + 4) + "s";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 8000);
+}
+setInterval(createHeart, 300);
+
+// Layer Control
+function showLayer(id) {
+    document.querySelectorAll(".layer").forEach(l => l.classList.remove("active"));
+    document.getElementById(id).classList.add("active");
+}
+
+// Typing Effect
+let i = 0;
+const romanticTexts = [
+    "Amyrah... Ye sirf tumhare liye banaya 💕",
+    "Happy Birthday Meri Jaan! 🎂✨",
+    "Tu meri sabse special hai ❤️"
+];
+let txtIndex = 0;
+
+function typeRomantic() {
+    const typingEl = document.getElementById("typing");
+    if (i < romanticTexts[txtIndex].length) {
+        typingEl.innerHTML += romanticTexts[txtIndex][i];
+        i++;
+        setTimeout(typeRomantic, 100);
+    } else {
+        setTimeout(() => {
+            if (txtIndex < romanticTexts.length - 1) {
+                txtIndex++;
+                i = 0;
+                typingEl.innerHTML = '';
+                setTimeout(typeRomantic, 500);
+            } else {
+                setTimeout(() => {
+                    document.getElementById("countdown").style.display = 'block';
+                    startCountdown();
+                }, 2000);
+            }
+        }, 2000);
+    }
+}
+
+// Countdown - ✅ FIXED
+function startCountdown() {
+    const countdownEl = document.getElementById("countdown");
+    let count = 5;
+    
+    const timer = setInterval(() => {
+        if (count > 0) {
+            countdownEl.textContent = `${count}... 💖`; // ✅ FIXED
+            count--;
+        } else {
+            clearInterval(timer);
+            countdownEl.textContent = 'Shuru Ho Raha Hai! ✨';
+            setTimeout(() => {
+                showLayer("birthday");
+            }, 1000);
+        }
+    }, 1000);
+}
+
+// Navigation
+function showMyLove() {
+    showLayer("love");
+    confetti({
+        particleCount: 120,
+        spread: 80,
+        origin: { y: 0.6 }
+    });
+}
+
+function celebrateLove() {
+    for(let i = 0; i < 10; i++) {
+        setTimeout(() => {
+            confetti({
+                particleCount: 200,
+                spread: 100,
+                origin: { 
+                    x: Math.random() * 0.8 + 0.1, 
+                    y: Math.random() * 0.4 + 0.2 
+                }
+            });
+        }, i * 200);
+    }
+    for(let i = 0; i < 60; i++) {
+        setTimeout(() => createHeart(), i * 80);
+    }
+}
+
+// Music Toggle
+function toggleMusic() {
+    const btn = document.getElementById("musicToggle");
+    const isMuted = btn.textContent === '🔇';
+    btn.textContent = isMuted ? '🎵' : '🔇';
+}
+
+// Touch Support
+let startY = 0;
+document.addEventListener('touchstart', (e) => {
+    startY = e.touches[0].clientY;
+});
+
+document.addEventListener('touchend', (e) => {
+    const endY = e.changedTouches[0].clientY;
+    const diff = startY - endY;
+    if (Math.abs(diff) > 80) {
+        if (diff > 0 && document.getElementById('birthday').classList.contains('active')) {
+            showMyLove();
+        }
+    }
+});
+
+// START
+window.addEventListener('load', () => {
+    setTimeout(typeRomantic, 500);
+    animateStars();
+});
+</script>
+</body>
+</html>
